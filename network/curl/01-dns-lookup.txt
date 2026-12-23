@@ -1,0 +1,14 @@
+Server:  ns2.caching.vfe-hosting.net
+Address:  62.240.110.198
+
+Name:    jsonplaceholder.typicode.com
+Addresses:  172.67.167.151
+	  104.21.59.19
+
+Server:  ns2.caching.vfe-hosting.net
+Address:  62.240.110.198
+
+Name:    jsonplaceholder.typicode.com
+Addresses:  2606:4700:3037::ac43:a797
+	  2606:4700:3033::6815:3b13
+

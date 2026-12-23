@@ -1,0 +1,11 @@
+* Added jsonplaceholder.typicode.com:443:104.21.59.19 to DNS cache
+* Hostname jsonplaceholder.typicode.com was found in DNS cache
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0*   Trying 104.21.59.19:443...
+* schannel: disabled automatic use of client certificate
+* Recv failure: Connection was reset
+* schannel: failed to receive handshake, SSL/TLS connection failed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+* closing connection #0
+curl: (35) Recv failure: Connection was reset
