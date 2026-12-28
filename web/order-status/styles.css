@@ -133,4 +133,10 @@ button {
     gap: 1rem;
     align-items: start;
   }
+  .summary {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+  }
 }
