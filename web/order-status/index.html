@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NilePantry — Order Status</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="brand">NilePantry</h1>
+      <p class="subtitle">Order Tracking</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card order-summary" aria-labelledby="order-heading">
+      <div class="summary-top">
+        <h2 id="order-heading">Order #NP-MAA-29874</h2>
+        <span class="status-badge">Out for Delivery</span>
+      </div>
+      <dl class="order-meta">
+        <div>
+          <dt>Customer</dt>
+          <dd>Leanne Graham</dd>
+        </div>
+        <div>
+          <dt>Estimated Arrival</dt>
+          <dd>Today, 2:30 PM</dd>
+        </div>
+        <div>
+          <dt>Delivery Address</dt>
+          <dd>Maadi, Cairo</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="card order-progress" aria-labelledby="progress-heading">
+      <h2 id="progress-heading">Tracking Progress</h2>
+      <ol class="timeline">
+        <li class="step done">
+          <span class="step-title">Order Confirmed</span>
+          <span class="step-time">12:15 PM</span>
+        </li>
+        <li class="step done">
+          <span class="step-title">Packed at Warehouse</span>
+          <span class="step-time">1:00 PM</span>
+        </li>
+        <li class="step current" aria-current="step">
+          <span class="step-title">Out for Delivery</span>
+          <span class="step-time">1:45 PM</span>
+        </li>
+        <li class="step">
+          <span class="step-title">Delivered</span>
+          <span class="step-time">Pending</span>
+        </li>
+      </ol>
+    </section>
+
+    <section class="card order-items" aria-labelledby="items-heading">
+      <h2 id="items-heading">Items</h2>
+      <ul class="items-list">
+        <li>
+          <span>Fresh Tomatoes (1 kg)</span>
+          <span>25 EGP</span>
+        </li>
+        <li>
+          <span>Baladi Bread (5 pcs)</span>
+          <span>15 EGP</span>
+        </li>
+        <li>
+          <span>Olive Oil (500 ml)</span>
+          <span>180 EGP</span>
+        </li>
+      </ul>
+      <div class="total-row">
+        <strong>Total</strong>
+        <strong>220 EGP</strong>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 NilePantry</p>
+  </footer>
+</body>
+</html>
