@@ -1,60 +1,11 @@
-{
-  "id": 1,
-  "name": "Leanne Graham",
-  "username": "Bret",
-  "email": "Sincere@april.biz",
-  "address": {
-    "street": "Kulas Light",
-    "suite": "Apt. 556",
-    "city": "Gwenborough",
-    "zipcode": "92998-3874",
-    "geo": {
-      "lat": "-37.3159",
-      "lng": "81.1496"
-    }
-  },
-  "phone": "1-770-736-8031 x56442",
-  "website": "hildegard.org",
-  "company": {
-    "name": "Romaguera-Crona",
-    "catchPhrase": "Multi-layered client-server neural-net",
-    "bs": "harness real-time e-markets"
-  }
-}* Host jsonplaceholder.typicode.com:80 was resolved.
-* IPv6: 2a06:98c1:3120::6, 2a06:98c1:3121::6
-* IPv4: 188.114.97.6, 188.114.96.6
-*   Trying [2a06:98c1:3120::6]:80...
-* Connected to jsonplaceholder.typicode.com (2a06:98c1:3120::6) port 80
-* using HTTP/1.x
-> GET /users/1 HTTP/1.1
-> Host: jsonplaceholder.typicode.com
-> User-Agent: curl/8.12.1
-> Accept: */*
-> 
-* Request completely sent off
-< HTTP/1.1 200 OK
-< Date: Sun, 27 Dec 2026 17:24:24 GMT
-< Content-Type: application/json; charset=utf-8
-< Content-Length: 509
-< Connection: keep-alive
-< access-control-allow-credentials: true
-< Cache-Control: max-age=43200
-< etag: W/"1fd-+2Y3G3w049iSZtw5t1mzSnunngE"
-< expires: -1
-< pragma: no-cache
-< vary: Origin, Accept-Encoding
-< x-content-type-options: nosniff
-< x-powered-by: Express
-< x-ratelimit-limit: 3600000
-< x-ratelimit-remaining: 3599989
-< x-ratelimit-reset: 1797674419
-< Accept-Ranges: bytes
-< Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
-< cf-cache-status: HIT
-< Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=AJwErtNPTS4mfTrA8xtxvbHjmMXWP%2FGU81SkXnlUr1ILGNSRZVbUNAYErE9%2BqShNNiWBURI6UmJdFwh6TwaoPX8hKYgl%2FG4to9RjZGypL0EsCBRH0UGx%2FqFkspRwwwbGAObgAlYn4GhtNObiJgIf8pcdK56vaoHAKdnc"}]}
-< Server: cloudflare
-< CF-RAY: a70a04c4e8a84512-MRS
-< alt-svc: h3=":443"; ma=86400
-< 
-{ [509 bytes data]
-* Connection #0 to host jsonplaceholder.typicode.com left intact
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0* Host jsonplaceholder.typicode.com:443 was resolved.
+* IPv6: (none)
+* IPv4: 172.67.167.151, 104.21.59.19
+*   Trying 172.67.167.151:443...
+* schannel: disabled automatic use of client certificate
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:02 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:03 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:04 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:05 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:06 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:07 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:08 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:09 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:10 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:11 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:12 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:13 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:14 --:--:--     0* schannel: failed to receive handshake, SSL/TLS connection failed
+  0     0    0     0    0     0      0      0 --:--:--  0:00:15 --:--:--     0
+* closing connection #0
+curl: (35) schannel: failed to receive handshake, SSL/TLS connection failed

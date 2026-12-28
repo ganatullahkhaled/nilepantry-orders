@@ -1,37 +1,11 @@
-{}* Host jsonplaceholder.typicode.com:80 was resolved.
-* IPv6: 2a06:98c1:3120::6, 2a06:98c1:3121::6
-* IPv4: 188.114.97.6, 188.114.96.6
-*   Trying [2a06:98c1:3120::6]:80...
-* Connected to jsonplaceholder.typicode.com (2a06:98c1:3120::6) port 80
-* using HTTP/1.x
-> GET /users/999 HTTP/1.1
-> Host: jsonplaceholder.typicode.com
-> User-Agent: curl/8.12.1
-> Accept: */*
-> 
-* Request completely sent off
-< HTTP/1.1 404 Not Found
-< Date: Sun, 27 Dec 2026 17:25:33 GMT
-< Content-Type: application/json; charset=utf-8
-< Content-Length: 2
-< Connection: keep-alive
-< access-control-allow-credentials: true
-< Cache-Control: max-age=43200
-< etag: W/"2-vyGp6PvFo4RvsFtPoIWeCReyIC8"
-< expires: -1
-< pragma: no-cache
-< vary: Origin, Accept-Encoding
-< x-content-type-options: nosniff
-< x-powered-by: Express
-< x-ratelimit-limit: 3600000
-< x-ratelimit-remaining: 3599998
-< x-ratelimit-reset: 1798393148
-< Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
-< cf-cache-status: EXPIRED
-< Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=WGT4yKb4i7JZvkYNQgOeO1%2Faxcf3xHoTtS5KOb96IyoCzuHWxDMo12YZDgtHkGgm1A8wyodOGRx8DHC%2Bfr60ia8zZFW91NJ%2B2yoENKG2SWAvqyGZlegkGlUgGDEEjpmBQzez0jDuCnRzXBjKsKtQPyXqtmd7tlbEnIZN"}]}
-< Server: cloudflare
-< CF-RAY: a70a06762bb44512-MRS
-< alt-svc: h3=":443"; ma=86400
-< 
-{ [2 bytes data]
-* Connection #0 to host jsonplaceholder.typicode.com left intact
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0* Host jsonplaceholder.typicode.com:443 was resolved.
+* IPv6: (none)
+* IPv4: 172.67.167.151, 104.21.59.19
+*   Trying 172.67.167.151:443...
+* schannel: disabled automatic use of client certificate
+  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:02 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:03 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:04 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:05 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:06 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:07 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:08 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:09 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:10 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:11 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:12 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:13 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:14 --:--:--     0* schannel: failed to receive handshake, SSL/TLS connection failed
+  0     0    0     0    0     0      0      0 --:--:--  0:00:15 --:--:--     0
+* closing connection #0
+curl: (35) schannel: failed to receive handshake, SSL/TLS connection failed
