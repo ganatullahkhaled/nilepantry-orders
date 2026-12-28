@@ -1,11 +1,51 @@
-  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
-                                 Dload  Upload   Total   Spent    Left  Speed
-  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0* Host jsonplaceholder.typicode.com:443 was resolved.
-* IPv6: (none)
-* IPv4: 172.67.167.151, 104.21.59.19
-*   Trying 172.67.167.151:443...
+{
+  "title": "Deliver order",
+  "completed": false,
+  "userId": 1,
+  "id": 201
+}* Host jsonplaceholder.typicode.com:443 was resolved.
+* IPv6: 2a06:98c1:3121::6, 2a06:98c1:3120::6
+* IPv4: 188.114.97.6, 188.114.96.6
+*   Trying [2a06:98c1:3121::6]:443...
 * schannel: disabled automatic use of client certificate
-  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:02 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:03 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:04 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:05 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:06 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:07 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:08 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:09 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:10 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:11 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:12 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:13 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:14 --:--:--     0* schannel: failed to receive handshake, SSL/TLS connection failed
-  0     0    0     0    0     0      0      0 --:--:--  0:00:15 --:--:--     0
-* closing connection #0
-curl: (35) schannel: failed to receive handshake, SSL/TLS connection failed
+* Connected to jsonplaceholder.typicode.com (2a06:98c1:3121::6) port 443
+* using HTTP/1.x
+> POST /todos HTTP/1.1
+> Host: jsonplaceholder.typicode.com
+> User-Agent: curl/8.12.1
+> Accept: */*
+> Content-Type: application/json
+> Content-Length: 54
+> 
+} [54 bytes data]
+* upload completely sent off: 54 bytes
+* schannel: remote party requests renegotiation
+* schannel: renegotiating SSL/TLS connection
+* schannel: SSL/TLS connection renegotiated
+< HTTP/1.1 201 Created
+< Date: Mon, 28 Dec 2026 22:55:26 GMT
+< Content-Type: application/json; charset=utf-8
+< Content-Length: 80
+< Connection: keep-alive
+< access-control-allow-credentials: true
+< access-control-expose-headers: Location
+< Cache-Control: no-cache
+< etag: W/"50-JKIQkfhlTD43hqZDj/QVkPmj+es"
+< expires: -1
+< location: https://jsonplaceholder.typicode.com/todos/201
+< pragma: no-cache
+< vary: Origin, X-HTTP-Method-Override, Accept-Encoding
+< x-content-type-options: nosniff
+< x-powered-by: Express
+< x-ratelimit-limit: 3600000
+< x-ratelimit-remaining: 3599999
+< x-ratelimit-reset: 1798499041
+< cf-cache-status: DYNAMIC
+< Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+< Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=noWBOfkVw2wIAsr4XqDOg8VaNPfgOykwCu61T5RUe0EQwvWLnYa9ey9ZsdnJrixUmHyIRjfbhAIPXsqXmrMGJhWkXORcb3pq3xuzMf4I4jeRnU1Vnb%2BoW5%2BAypxup7HnI1VaRggMslPJpT0MXTDKY%2FBfTe9qmJOb5Gdw"}]}
+< Server: cloudflare
+< CF-RAY: a714270eef6ae244-MRS
+< alt-svc: h3=":443"; ma=86400
+< 
+{ [80 bytes data]
+* Connection #0 to host jsonplaceholder.typicode.com left intact
